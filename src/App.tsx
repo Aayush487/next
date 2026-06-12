@@ -529,7 +529,7 @@ export default function App() {
                 </a>
 
                 <a 
-                  href="https://wa.me/917666264980?text=We%20Are%20looking%20Hostel"
+                  href="https://wa.me/917666264980?text=We%20are%20looking%20for%20a%20hostel%20near%20the%20college."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-4 rounded-xl text-sm transition-all duration-200 hover:-translate-y-0.5 active:scale-95 flex items-center gap-2"
@@ -1422,7 +1422,7 @@ export default function App() {
                   <MessageSquare className="w-5 h-5 text-teal-600 shrink-0 mt-0.5" />
                   <div>
                     <strong className="block text-slate-900">WhatsApp</strong>
-                    <a href="https://wa.me/917666264980?text=We%20Are%20looking%20Hostel" target="_blank" rel="noopener noreferrer" className="text-teal-600 text-xs font-bold hover:underline font-mono">
+                    <a href="https://wa.me/917666264980?text=We%20are%20looking%20for%20a%20hostel%20near%20the%20college" target="_blank" rel="noopener noreferrer" className="text-teal-600 text-xs font-bold hover:underline font-mono">
                       +91 76662 64980
                     </a>
                   </div>
@@ -1608,12 +1608,12 @@ export default function App() {
               Call Now
             </a>
             <a 
-              href="https://wa.me/917666264980?text=We%20Are%20looking%20Hostel" 
+              href="https://wa.me/917666264980?text=We%20are%20looking%20for%20a%20hostel%20near%20the%20college." 
               target="_blank"
               rel="noopener noreferrer"
               className="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-6 py-3.5 rounded-xl tracking-wider uppercase transition inline-flex items-center gap-1.5"
             >
-              💬 WhatsApp Us
+              <MessageSquare className="w-4 h-4" /> WhatsApp Us
             </a>
             <a 
               href="https://maps.google.com/?q=Symbiosis+Infotech+Campus+Hinjawadi+Pune" 
@@ -1677,7 +1677,7 @@ export default function App() {
       {/* FLOAT ACTION BUTTON HUD */}
       <div className="fixed bottom-6 right-6 z-45 flex flex-col gap-3">
         <a 
-          href="https://wa.me/917666264980?text=We%20Are%20looking%20Hostel"
+          href="https://wa.me/917666264980?text=We%20are%20looking%20for%20a%20hostel%20near%20the%20college"
           target="_blank"
           rel="noopener noreferrer"
           className="bg-emerald-600 hover:bg-emerald-500 text-white p-3.5 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 transform hover:scale-110 relative group"
