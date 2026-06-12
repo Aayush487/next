@@ -922,7 +922,7 @@ export default function App() {
                   <img 
                     src={hostel.photo} 
                     alt={hostel.name} 
-                    className="w-full h-full object-contain group-hover:scale-102 transition duration-500"
+                    className="w-full h-full object-cover group-hover:scale-102 transition duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
                   
@@ -1072,17 +1072,13 @@ export default function App() {
                 <img 
                   src={img.url} 
                   alt={img.title} 
-                  className="w-full h-full object-contain group-hover:scale-105 transition duration-500"
+                  className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                 />
                 <div className="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                   <div className="bg-white/95 backdrop-blur-md p-3 rounded-full shadow-lg text-slate-900 flex items-center gap-1.5 scale-95 group-hover:scale-100 transition">
                     <Eye className="w-4 h-4 text-teal-600" />
                     <span className="text-[10px] uppercase tracking-wider font-extrabold">Zoom Image</span>
                   </div>
-                </div>
-                {/* Title overlay strip */}
-                <div className="absolute bottom-4 left-4 right-4 bg-slate-900/80 backdrop-blur-md py-1.5 px-3 rounded-lg text-white text-[10px] font-bold line-clamp-1 border border-white/5 opacity-0 group-hover:opacity-100 transition-opacity">
-                  {img.title}
                 </div>
               </div>
             ))}
@@ -1740,9 +1736,6 @@ export default function App() {
               alt={lightboxImage.title} 
               className="rounded-2xl max-w-full max-h-[75vh] object-contain shadow-2xl border border-white/10"
             />
-            <p className="text-white text-sm font-bold mt-4 tracking-wide bg-slate-900/80 px-4 py-2 rounded-lg border border-white/5">
-              {lightboxImage.title}
-            </p>
           </div>
         </div>
       )}
