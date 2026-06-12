@@ -520,15 +520,15 @@ export default function App() {
                 </a>
                 
                 <a 
-                  href="tel:+919888888888"
+                  href="tel:+918888873572"
                   className="bg-slate-900 hover:bg-slate-850 text-white border border-slate-800 font-bold px-6 py-4 rounded-xl text-sm transition-all duration-200 hover:-translate-y-0.5 active:scale-95 flex items-center gap-2"
                 >
                   <Phone className="w-4 h-4 text-teal-400" />
-                  Call Support
+                  Call Anurag
                 </a>
 
                 <a 
-                  href="https://wa.me/919888888888?text=Hello,%20I'm%20interested%20in%20arranging%20a%20visit%20to%20NextGen%20Living%20Pune."
+                  href="https://wa.me/917666264980?text=We%20Are%20looking%20Hostel"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-4 rounded-xl text-sm transition-all duration-200 hover:-translate-y-0.5 active:scale-95 flex items-center gap-2"
@@ -1400,11 +1400,29 @@ export default function App() {
                 </div>
 
                 <div className="flex gap-3 items-start text-sm pt-2 border-t border-slate-100">
+                  <User className="w-5 h-5 text-teal-600 shrink-0 mt-0.5" />
+                  <div>
+                    <strong className="block text-slate-900">Contact Person</strong>
+                    <span className="text-slate-600 text-xs leading-relaxed block mt-1">
+                      Anurag Khanna
+                    </span>
+                  </div>
+                </div>
+                <div className="flex gap-3 items-start text-sm pt-2 border-t border-slate-100">
                   <Phone className="w-5 h-5 text-teal-600 shrink-0 mt-0.5" />
                   <div>
-                    <strong className="block text-slate-900">Active Mobile Number Helpline</strong>
-                    <a href="tel:+919888888888" className="text-teal-600 text-xs font-bold hover:underline font-mono">
-                      +91 98888 88888
+                    <strong className="block text-slate-900">Call</strong>
+                    <a href="tel:+918888873572" className="text-teal-600 text-xs font-bold hover:underline font-mono">
+                      +91 88888 73572
+                    </a>
+                  </div>
+                </div>
+                <div className="flex gap-3 items-start text-sm pt-2 border-t border-slate-100">
+                  <span className="text-lg shrink-0 mt-0.5">💬</span>
+                  <div>
+                    <strong className="block text-slate-900">WhatsApp</strong>
+                    <a href="https://wa.me/917666264980?text=We%20Are%20looking%20Hostel" target="_blank" rel="noopener noreferrer" className="text-teal-600 text-xs font-bold hover:underline font-mono">
+                      +91 76662 64980
                     </a>
                   </div>
                 </div>
@@ -1582,14 +1600,14 @@ export default function App() {
 
           <div className="pt-4 flex flex-wrap justify-center gap-4">
             <a 
-              href="tel:+919888888888" 
+              href="tel:+918888873572" 
               className="bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold px-6 py-3.5 rounded-xl tracking-wider uppercase transition inline-flex items-center gap-1.5"
             >
               <Phone className="w-4 h-4" />
               Call Now
             </a>
             <a 
-              href="https://wa.me/919888888888?text=Hello,%20I'm%20interested%20in%20NextGen%20Living" 
+              href="https://wa.me/917666264980?text=We%20Are%20looking%20Hostel" 
               target="_blank"
               rel="noopener noreferrer"
               className="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-6 py-3.5 rounded-xl tracking-wider uppercase transition inline-flex items-center gap-1.5"
@@ -1658,7 +1676,7 @@ export default function App() {
       {/* FLOAT ACTION BUTTON HUD */}
       <div className="fixed bottom-6 right-6 z-45 flex flex-col gap-3">
         <a 
-          href="https://wa.me/919888888888?text=Hello,%20I'm%20requesting%20available%20spots%20guideline"
+          href="https://wa.me/917666264980?text=We%20Are%20looking%20Hostel"
           target="_blank"
           rel="noopener noreferrer"
           className="bg-emerald-600 hover:bg-emerald-500 text-white p-3.5 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 transform hover:scale-110 relative group"
@@ -1670,11 +1688,11 @@ export default function App() {
         </a>
 
         <a 
-          href="tel:+919888888888"
+          href="tel:+918888873572"
           className="bg-teal-600 hover:bg-teal-500 text-white p-3.5 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 transform hover:scale-110 relative group"
         >
           <span className="absolute right-14 bg-teal-950 text-white text-[10px] py-1 px-2.5 rounded-lg opacity-0 group-hover:opacity-100 transition whitespace-nowrap font-bold">
-            Call Warden Now
+            Call Anurag Khanna
           </span>
           <Phone className="w-5 h-5" />
         </a>
