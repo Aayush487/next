@@ -148,7 +148,7 @@ export default function App() {
       roomType: "2 Sharing Room",
       pricing: "Starting From ₹5,000/Month",
       address: "Atul Plaza, Near Bharati Vidyapeeth University Campus, Katraj, Pune, Maharashtra 411046",
-      landmark: "Near Bharati Vidyapeeth Campus Main Gate",
+      landmark: "Near Dy Patil college Akurdi",
       googleMapLink: "https://maps.app.goo.gl/zxUuRx9BNQKht82a6",
       spotsLeft: 3
     },
@@ -171,7 +171,7 @@ export default function App() {
       roomType: "2 Sharing Room",
       pricing: "Starting From ₹5,000/Month",
       address: "Pratibha Angan, Near Symbiosis Institute of Technology, Hinjawadi Phase 1, Pune, Maharashtra 411057",
-      landmark: "Opposite Symbiosis Hinjawadi Campus Gate No 2",
+      landmark: "D mart Road opp. RP Fitness",
       googleMapLink: "https://maps.app.goo.gl/uxtrsDVaKf2Jz9YWA",
       spotsLeft: 5
     },
@@ -194,7 +194,7 @@ export default function App() {
       roomType: "2 Sharing Room",
       pricing: "Starting From ₹5,000/Month",
       address: "Yashwant Apartment, Opp. VIT College Road, Bibwewadi, Pune, Maharashtra 411037",
-      landmark: "2 Mins walk from VIT College Ground",
+      landmark: "near global hospital akurdi",
       googleMapLink: "https://maps.app.goo.gl/aWC153YGLRxpMFdSA",
       spotsLeft: 2
     },
@@ -217,7 +217,7 @@ export default function App() {
       roomType: "2 Sharing Room",
       pricing: "Starting From ₹5,000/Month",
       address: "Teja Shree Sadan, Akurdi Chowk, Near D.Y. Patil International University, Pune, Maharashtra 411035",
-      landmark: "Near Akurdi Railway Station Road",
+      landmark: "near D mart",
       googleMapLink: "https://maps.app.goo.gl/o4ngYVM6MKVQncf86",
       spotsLeft: 6
     }
