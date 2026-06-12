@@ -143,7 +143,7 @@ export default function App() {
         "Daily Housekeeping",
         "Fingerprint Entry",
         "CCTV Security",
-        "Doctor on Call",
+        "Washing Machine",
         "Drinking Water Facility"
       ],
       roomType: "2 Sharing Room",
@@ -167,7 +167,7 @@ export default function App() {
         "Fingerprint Access",
         "CCTV Security",
         "Sit-Out Area",
-        "Doctor on Call"
+        "Washing Machine"
       ],
       roomType: "2 Sharing Room",
       pricing: "Starting From ₹5,000/Month",
@@ -212,7 +212,7 @@ export default function App() {
         "Daily Cleaning",
         "Fingerprint Access",
         "CCTV Security",
-        "Doctor on Call",
+        "Washing Machine",
         "Drinking Water Facility"
       ],
       roomType: "2 Sharing Room",
@@ -574,7 +574,7 @@ export default function App() {
                   { text: "Fingerprint Entry System", desc: "Biometric authentication at the gateway." },
                   { text: "24/7 CCTV Security", desc: "Full camera coverage and female wardens." },
                   { text: "Daily Housekeeping", desc: "Sweeping, mopping, trash disposal, clean washrooms." },
-                  { text: "Doctor on Call", desc: "Quick professional medical assistance during emergencies." }
+                  { text: "Washing Machine", desc: "Clean clothes without leaving the hostel premises." }
                 ].map((item, index) => (
                   <div key={index} className="flex gap-3 items-start border-b border-slate-800/60 pb-3 last:border-0 last:pb-0">
                     <div className="bg-teal-500/10 text-teal-400 p-1.5 rounded-lg shrink-0">
@@ -709,14 +709,14 @@ export default function App() {
               </p>
             </div>
 
-            {/* doctor-on-call */}
+            {/* washing-machine */}
             <div className="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-start gap-4 hover:shadow-md transition duration-300">
-              <div className="bg-orange-50 text-orange-700 p-3 rounded-xl font-bold text-xl">
-                🏥
+              <div className="bg-cyan-50 text-cyan-700 p-3 rounded-xl font-bold text-xl">
+                🧺
               </div>
-              <h3 className="text-lg font-black text-slate-950">Doctor on Call</h3>
+              <h3 className="text-lg font-black text-slate-950">Washing Machine</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Professional medical emergency guidelines and direct doctor-on-call arrangements to deal with health issues instantly.
+                Laundry facilities available on-site for convenient clothes washing.
               </p>
             </div>
 
@@ -855,10 +855,10 @@ export default function App() {
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-lg">🏥</span>
+                  <span className="text-lg">🧺</span>
                   <div>
-                    <strong className="block text-slate-900 font-bold">Doctor on Call</strong>
-                    <span className="text-xs text-slate-500">Instant contacts with neighboring emergency clinics.</span>
+                    <strong className="block text-slate-900 font-bold">Washing Machine</strong>
+                    <span className="text-xs text-slate-500">On-site laundry facility for all residents.</span>
                   </div>
                 </li>
               </ul>
@@ -1108,7 +1108,7 @@ export default function App() {
                   { title: "24/7 CCTV Monitoring", icon: "📹", desc: "Digital video data feed streamed directly to control rooms." },
                   { title: "Round-the-Clock Security", icon: "🛡️", desc: "Disciplined security guards stationed at entrances 24 hours daily." },
                   { title: "Secure Hostel Premises", icon: "🚨", desc: "Aesthetic high boundaries, gated checkpoints and secure locks." },
-                  { title: "Doctor on Call", icon: "🏥", desc: "On-call emergency systems backed by local doctors." },
+                  { title: "Washing Machine", icon: "🧺", desc: "Laundry service available for all residents." },
                   { title: "Professional Management", icon: "👨‍💼", desc: "Proactive female & male administrative supervisors maintaining rules." }
                 ].map((item, index) => (
                   <div key={index} className="flex gap-3 items-start">
