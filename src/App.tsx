@@ -5,7 +5,13 @@
 
 import React, { useState, useEffect } from "react";
 import logo from "./assets/images/logo.png";
-import pratibhaAnganImage from "./assets/Pratibha Angan/Building Pratibha Angan.png";
+import pratibhaAnganBuilding from "./assets/Pratibha Angan/Building Pratibha Angan.png";
+import pratibhaAnganRoom1 from "./assets/Pratibha Angan/Room 1 Pratibha Angan.png";
+import pratibhaAnganRoom2 from "./assets/Pratibha Angan/Room 2 Pritibha angan.png";
+import pratibhaAnganOpenSpace1 from "./assets/Pratibha Angan/open space  Pratibha Angan.png";
+import pratibhaAnganOpenSpace2 from "./assets/Pratibha Angan/Open space 2 pratibha angan.png";
+import pratibhaAnganKitchen from "./assets/Pratibha Angan/Kitchen Pratibha Angan.png";
+import pratibhaAnganBalcony from "./assets/Pratibha Angan/balconi Pratibha angan.png";
 import tejaShreeImage from "./assets/Teja Shree Sadan/Building Teja Shree Sadan.png";
 import yashwantApartmentImage from "./assets/Yashwant Apartment/Building Yashwant Apartment.png";
 import atulPlazaImage from "./assets/Atul Plaza/Building Atul Plaza.jpeg";
@@ -146,7 +152,7 @@ export default function App() {
       id: "pratibha-angan",
       name: "Pratibha Angan – Lucky Boys Hostel",
       gender: "Boys",
-      photo: pratibhaAnganImage,
+      photo: pratibhaAnganBuilding,
       about: "Pratibha Angan provides comfortable and affordable accommodation for boys with spacious rooms, modern amenities, and a disciplined environment. The hostel is ideal for students and working professionals looking for a safe and productive place to stay.",
       facilities: [
         "Fully Furnished Rooms",
@@ -221,17 +227,21 @@ export default function App() {
     { id: 3, hostel: "atul-plaza", url: atulPlazaRoom2, title: "Another Room View" },
     { id: 4, hostel: "atul-plaza", url: atulPlazaBalcony, title: "Balcony" },
     // Pratibha Angan Photos
-    { id: 5, hostel: "pratibha-angan", url: pratibhaAnganImage, title: "Pratibha Angan Exterior" },
-    { id: 6, hostel: "pratibha-angan", url: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=600", title: "Common Lounge" },
-    { id: 7, hostel: "pratibha-angan", url: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&q=80&w=600", title: "Biometric Entry" },
+    { id: 5, hostel: "pratibha-angan", url: pratibhaAnganBuilding, title: "Pratibha Angan Exterior" },
+    { id: 6, hostel: "pratibha-angan", url: pratibhaAnganRoom1, title: "Room 1" },
+    { id: 7, hostel: "pratibha-angan", url: pratibhaAnganRoom2, title: "Room 2" },
+    { id: 8, hostel: "pratibha-angan", url: pratibhaAnganOpenSpace1, title: "Open Space 1" },
+    { id: 9, hostel: "pratibha-angan", url: pratibhaAnganOpenSpace2, title: "Open Space 2" },
+    { id: 10, hostel: "pratibha-angan", url: pratibhaAnganKitchen, title: "Kitchen" },
+    { id: 11, hostel: "pratibha-angan", url: pratibhaAnganBalcony, title: "Balcony" },
     // Yashwant Apartment Photos
-    { id: 8, hostel: "yashwant-apartment", url: yashwantApartmentImage, title: "Yashwant Apartment Exterior" },
-    { id: 9, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&q=80&w=600", title: "Dining Area" },
-    { id: 10, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&q=80&w=600", title: "CCTV Monitoring" },
+    { id: 12, hostel: "yashwant-apartment", url: yashwantApartmentImage, title: "Yashwant Apartment Exterior" },
+    { id: 13, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&q=80&w=600", title: "Dining Area" },
+    { id: 14, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&q=80&w=600", title: "CCTV Monitoring" },
     // Teja Shree Sadan Photos
-    { id: 11, hostel: "teja-shree", url: tejaShreeImage, title: "Teja Shree Sadan Exterior" },
-    { id: 12, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600", title: "Boys Hostel Room" },
-    { id: 13, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600", title: "Study Area" }
+    { id: 15, hostel: "teja-shree", url: tejaShreeImage, title: "Teja Shree Sadan Exterior" },
+    { id: 16, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600", title: "Boys Hostel Room" },
+    { id: 17, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600", title: "Study Area" }
   ];
 
   // Testimonials
