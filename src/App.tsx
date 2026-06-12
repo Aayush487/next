@@ -4,6 +4,7 @@
  */
 
 import React, { useState, useEffect } from "react";
+import logo from "./assets/images/logo.png";
 import { 
   Phone, 
   Mail, 
@@ -395,21 +396,15 @@ export default function App() {
 
       {/* STICKY SWISS NAVIGATION HEADER */}
       <header className="sticky top-0 bg-white/90 backdrop-blur-md z-40 border-b border-slate-200/80 transition-all shadow-sm">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
           
           {/* Logo brand */}
           <a href="#" className="flex items-center gap-3 group">
-            <div className="bg-teal-600 group-hover:bg-teal-700 text-white p-2.5 rounded-xl transition duration-300">
-              <Compass className="w-6 h-6 rotate-45" />
-            </div>
-            <div>
-              <span className="text-[22px] font-black tracking-tight text-slate-950 block leading-tight">
-                NextGen Living
-              </span>
-              <span className="text-[10px] uppercase font-bold tracking-widest text-teal-600 block mt-0.5">
-                Premium Hostel Brand • Pune
-              </span>
-            </div>
+            <img 
+              src={logo} 
+              alt="NextGen Living Logo" 
+              className="h-16 w-auto" 
+            />
           </a>
 
           {/* Desktop Nav */}
