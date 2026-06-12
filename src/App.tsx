@@ -8,6 +8,7 @@ import logo from "./assets/images/logo.png";
 import pratibhaAnganImage from "./assets/Pratibha Angan/Building Pratibha Angan.png";
 import tejaShreeImage from "./assets/Teja Shree Sadan/Building Teja Shree Sadan.png";
 import yashwantApartmentImage from "./assets/Yashwant Apartment/Building Yashwant Apartment.png";
+import atulPlazaImage from "./assets/Atul Plaza/Building Atul Plaza.jpeg";
 import { 
   Phone, 
   Mail, 
@@ -119,7 +120,7 @@ export default function App() {
       id: "atul-plaza",
       name: "Atul Plaza – Lucky Girls Hostel",
       gender: "Girls",
-      photo: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=800",
+      photo: atulPlazaImage,
       about: "Lucky Girls Hostel at Atul Plaza offers a safe, comfortable, and secure accommodation exclusively for girls. Designed for students and working professionals, the hostel provides modern amenities and a peaceful environment that supports learning and personal growth.",
       facilities: [
         "Fully Furnished Rooms",
@@ -212,7 +213,7 @@ export default function App() {
   // Gallery images - replace these with your hostel photos!
   const galleryImages = [
     // Atul Plaza Photos
-    { id: 1, hostel: "atul-plaza", url: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600", title: "Atul Plaza Exterior" },
+    { id: 1, hostel: "atul-plaza", url: atulPlazaImage, title: "Atul Plaza Exterior" },
     { id: 2, hostel: "atul-plaza", url: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=600", title: "Girls Hostel Room" },
     { id: 3, hostel: "atul-plaza", url: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600", title: "Study Area" },
     // Pratibha Angan Photos
@@ -903,11 +904,11 @@ export default function App() {
               >
                 
                 {/* Image and Gender Flag HUD */}
-                <div className="relative h-64 sm:h-72 overflow-hidden">
+                <div className="relative h-64 sm:h-72 overflow-hidden bg-slate-100">
                   <img 
                     src={hostel.photo} 
                     alt={hostel.name} 
-                    className="w-full h-full object-cover group-hover:scale-102 transition duration-500"
+                    className="w-full h-full object-contain group-hover:scale-102 transition duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
                   
@@ -1057,7 +1058,7 @@ export default function App() {
                 <img 
                   src={img.url} 
                   alt={img.title} 
-                  className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  className="w-full h-full object-contain group-hover:scale-105 transition duration-500"
                 />
                 <div className="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                   <div className="bg-white/95 backdrop-blur-md p-3 rounded-full shadow-lg text-slate-900 flex items-center gap-1.5 scale-95 group-hover:scale-100 transition">
