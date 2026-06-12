@@ -81,7 +81,6 @@ export default function App() {
   // Modal / Interactive states
   const [inquiryModalOpen, setInquiryModalOpen] = useState(false);
   const [selectedProperty, setSelectedProperty] = useState<Property | null>(null);
-  const [brochureOpen, setBrochureOpen] = useState(false);
   const [lightboxImage, setLightboxImage] = useState<{ url: string; title: string } | null>(null);
   const [activeFaq, setActiveFaq] = useState<number | null>(null);
   const [genderFilter, setGenderFilter] = useState<'all' | 'Boys' | 'Girls'>('all');
@@ -106,8 +105,7 @@ export default function App() {
     message: ""
   });
 
-  // Admin Portal State
-  const [adminMode, setAdminMode] = useState(false);
+
   const [inquiries, setInquiries] = useState<Inquiry[]>([]);
 
   // Curated Hostels data based strictly on user content
@@ -393,35 +391,7 @@ export default function App() {
         </div>
       )}
 
-      {/* TOP NOTIFICATION HEADER */}
-      <div className="bg-slate-950 text-[#F5F5F0] py-2 px-4 shadow-sm text-[11px] md:text-sm font-medium tracking-wide">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
-          <div className="flex flex-wrap items-center gap-4 justify-center">
-            <span className="bg-teal-500 text-slate-950 text-[9px] font-black uppercase px-2 py-0.5 rounded-md animate-pulse">
-              Admissions Open 2026
-            </span>
-            <span className="flex items-center gap-1.5 text-slate-300">
-              <Phone className="w-3.5 h-3.5 text-teal-400" />
-              <span>Call: +91 98888 88888</span>
-            </span>
-            <span className="flex items-center gap-1.5 text-slate-300">
-              <Mail className="w-3.5 h-3.5 text-teal-400" />
-              <span>info@nextgenliving.in</span>
-            </span>
-          </div>
-          <div className="flex items-center gap-4">
-            <span className="hidden lg:inline text-slate-400">📍 Pune Main Branch, Maharashtra</span>
-            <span className="h-3 w-px bg-slate-800"></span>
-            <button 
-              onClick={() => setAdminMode(!adminMode)} 
-              className="text-teal-400 hover:text-white transition font-semibold flex items-center gap-1 text-[11px] cursor-pointer"
-            >
-              <Lock className="w-3 h-3" />
-              <span>{adminMode ? "Exit Admin Portal" : "Admin Staff Portal"}</span>
-            </button>
-          </div>
-        </div>
-      </div>
+
 
       {/* STICKY SWISS NAVIGATION HEADER */}
       <header className="sticky top-0 bg-white/90 backdrop-blur-md z-40 border-b border-slate-200/80 transition-all shadow-sm">
@@ -455,13 +425,6 @@ export default function App() {
 
           {/* Booking & action */}
           <div className="hidden md:flex items-center gap-4">
-            <button 
-              onClick={() => setBrochureOpen(true)}
-              className="px-4 py-2 text-slate-700 hover:text-teal-600 font-bold text-xs flex items-center gap-1.5 transition cursor-pointer"
-            >
-              <FileText className="w-4 h-4 text-slate-500" />
-              Download Flyer
-            </button>
             <button 
               onClick={() => {
                 setInquiryForm(prev => ({ ...prev, hostelPreference: hostels[0].name }));
@@ -498,24 +461,15 @@ export default function App() {
               <a href="#faq" onClick={() => setMobileMenuOpen(false)} className="text-slate-800 font-bold text-base py-1 border-b border-slate-50">Resident FAQs</a>
               <a href="#contact" onClick={() => setMobileMenuOpen(false)} className="text-slate-800 font-bold text-base py-1">Get In Touch</a>
               
-              <div className="grid grid-cols-2 gap-3 pt-4 border-t border-slate-100">
+              <div className="pt-4 border-t border-slate-100">
                 <button 
                   onClick={() => {
                     setMobileMenuOpen(false);
                     setInquiryModalOpen(true);
                   }}
-                  className="bg-teal-600 text-white font-bold py-3 rounded-lg text-xs tracking-wider"
+                  className="bg-teal-600 text-white font-bold py-3 rounded-lg text-xs tracking-wider w-full"
                 >
                   🏠 Book Now
-                </button>
-                <button 
-                  onClick={() => {
-                    setMobileMenuOpen(false);
-                    setBrochureOpen(true);
-                  }}
-                  className="bg-slate-150 text-slate-700 font-bold py-3 rounded-lg text-xs"
-                >
-                  📰 View Flyer
                 </button>
               </div>
             </div>
@@ -542,11 +496,7 @@ export default function App() {
             {/* Left side hero highlights */}
             <div className="lg:col-span-7">
               
-              {/* Premium location indicator */}
-              <div className="inline-flex items-center gap-2 bg-teal-500/10 text-teal-400 border border-teal-500/35 px-4.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-6 animate-pulse">
-                <Sparkles className="w-3.5 h-3.5" />
-                <span>NextGen Living Pune • Premium Girls & Boys Premises</span>
-              </div>
+
 
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight leading-tight mb-6">
                 Premium Boys & Girls Hostel Accommodation <span className="text-teal-400 block mt-1 font-serif font-extrabold italic">in Pune</span>
@@ -1773,197 +1723,9 @@ export default function App() {
         </a>
       </div>
 
-      {/* ADMIN PORTAL PANEL OVERLAY DRAWER */}
-      {adminMode && (
-        <div className="fixed inset-0 bg-slate-900/80 backdrop-blur-md z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
-            
-            <div className="p-6 md:p-8 border-b border-slate-100 flex justify-between items-center bg-slate-950 text-white rounded-t-3xl">
-              <div>
-                <div className="flex items-center gap-2">
-                  <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-                  <span className="text-xs uppercase font-mono text-emerald-400 font-bold tracking-widest">Warden Dashboard Connected</span>
-                </div>
-                <h2 className="text-xl font-black mt-1">NextGen Living Registrations Panel</h2>
-              </div>
-              <button 
-                onClick={() => setAdminMode(false)}
-                className="bg-white/10 hover:bg-white/20 text-white p-2 rounded-xl transition cursor-pointer"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
 
-            <div className="p-6 md:p-8">
-              <div className="bg-slate-50 border border-slate-200 p-4 rounded-xl mb-6 text-xs text-slate-600">
-                <p className="font-bold text-slate-800">💡 Staff Portal Guide:</p>
-                This local engine stores submitted booking registrations securely inside the browser's <strong>localStorage</strong>. You can confirm calls, update statuses to 'Contacted' or 'Confirmed', or clean records directly.
-              </div>
 
-              {inquiries.length === 0 ? (
-                <div className="text-center py-12 border-2 border-dashed border-slate-200 rounded-2xl">
-                  <UserCheck className="w-12 h-12 text-slate-300 mx-auto mb-3" />
-                  <p className="text-slate-500 text-sm">No new student inquiries submitted yet.</p>
-                </div>
-              ) : (
-                <div className="space-y-4">
-                  {inquiries.map((inq) => (
-                    <div 
-                      key={inq.id} 
-                      className="bg-white border rounded-2xl p-5 shadow-sm space-y-3 relative"
-                    >
-                      <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-2">
-                        <div>
-                          <h4 className="font-extrabold text-slate-900 text-base">{inq.name}</h4>
-                          <span className="text-[10px] text-slate-400 font-mono">ID: {inq.id}  •  Submitted: {inq.createdAt}</span>
-                        </div>
-                        <span className={`px-3 py-1 rounded-full text-[10px] font-black uppercase text-center w-max ${
-                          inq.status === 'Confirmed' ? 'bg-emerald-100 text-emerald-800' :
-                          inq.status === 'Contacted' ? 'bg-blue-100 text-blue-800' : 'bg-amber-100 text-amber-800'
-                        }`}>
-                          ● {inq.status}
-                        </span>
-                      </div>
 
-                      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 text-xs pt-2 border-y border-slate-100 py-3">
-                        <div>
-                          <span className="text-slate-400 block">Phone Number:</span>
-                          <strong className="text-slate-900 font-mono">{inq.phone}</strong>
-                        </div>
-                        <div>
-                          <span className="text-slate-400 block">Email Address:</span>
-                          <strong className="text-slate-900">{inq.email}</strong>
-                        </div>
-                        <div>
-                          <span className="text-slate-400 block">College / Corporate Office:</span>
-                          <strong className="text-slate-900">{inq.collegeOrOffice}</strong>
-                        </div>
-                        <div>
-                          <span className="text-slate-400 block">Inquired Hostel Branch:</span>
-                          <strong className="text-teal-700">{inq.hostelPreference}</strong>
-                        </div>
-                        <div>
-                          <span className="text-slate-400 block">Room Preference:</span>
-                          <strong className="text-slate-900">{inq.roomPreference}</strong>
-                        </div>
-                      </div>
-
-                      <div>
-                        <span className="text-slate-400 text-xs block">Resident Message:</span>
-                        <p className="text-slate-600 text-xs leading-relaxed mt-1 bg-slate-50 p-3 rounded-lg border">
-                          "{inq.message}"
-                        </p>
-                      </div>
-
-                      <div className="flex flex-wrap justify-end gap-2 pt-3">
-                        <button 
-                          onClick={() => updateStatus(inq.id, 'Contacted')}
-                          className="px-3.5 py-1.5 bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-xs rounded-lg transition"
-                        >
-                          Mark Contacted
-                        </button>
-                        <button 
-                          onClick={() => updateStatus(inq.id, 'Confirmed')}
-                          className="px-3.5 py-1.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-bold text-xs rounded-lg transition"
-                        >
-                          Confirm PG Admission
-                        </button>
-                        <button 
-                          onClick={() => deleteInquiry(inq.id)}
-                          className="px-3.5 py-1.5 bg-rose-50 hover:bg-rose-100 text-rose-600 font-bold text-xs rounded-lg transition"
-                        >
-                          Delete Record
-                        </button>
-                      </div>
-
-                    </div>
-                  ))}
-                </div>
-              )}
-            </div>
-
-            <div className="p-6 border-t border-slate-100 bg-slate-50 rounded-b-3xl text-right">
-              <button 
-                onClick={() => setAdminMode(false)}
-                className="bg-slate-900 hover:bg-slate-800 text-white font-bold px-6 py-2.5 rounded-xl text-xs transition cursor-pointer"
-              >
-                Close Portal
-              </button>
-            </div>
-
-          </div>
-        </div>
-      )}
-
-      {/* FLYER / BROCHURE POPUP MODAL */}
-      {brochureOpen && (
-        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border">
-            
-            <div className="p-6 bg-teal-600 text-white flex justify-between items-center">
-              <div>
-                <span className="text-[10px] uppercase font-bold tracking-widest text-teal-200">Information Flyer</span>
-                <h3 className="text-lg font-black mt-1">NextGen Living Pune Brochure</h3>
-              </div>
-              <button 
-                onClick={() => setBrochureOpen(false)}
-                className="bg-white/10 hover:bg-white/20 text-white p-1.5 rounded-lg cursor-pointer"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
-
-            <div className="p-6 space-y-6">
-              
-              <div className="border border-slate-200 p-4 rounded-2xl bg-[#FAF9F6] text-xs space-y-3">
-                <div className="flex justify-between items-center border-b pb-2">
-                  <strong className="text-slate-900 text-sm">NextGen Living</strong>
-                  <span className="text-teal-600 font-black">₹5,000 / Month</span>
-                </div>
-                <p className="text-slate-600 leading-relaxed font-mono text-[11px]">
-                  ✓ Fully Furnished Bed setups<br />
-                  ✓ High-Speed WiFi internet<br />
-                  ✓ Geyser water & RO Filters<br />
-                  ✓ CCTV & biometric security gates<br />
-                  ✓ Daily Clean Room Mopping
-                </p>
-                <hr />
-                <p className="text-[10px] text-slate-400">
-                  Branches at: Katraj, Hinjawadi Phase 1, Bibwewadi VIT College Road, Akurdi Chowk.
-                </p>
-              </div>
-
-              <div className="bg-slate-100 p-4 rounded-xl flex gap-3 items-center">
-                <Info className="w-5 h-5 text-teal-600 shrink-0" />
-                <p className="text-xs text-slate-600 leading-normal">
-                  Alternatively, you can trigger standard browser printing to save this page layout directly as a PDF.
-                </p>
-              </div>
-
-              <div className="grid grid-cols-2 gap-3">
-                <button 
-                  onClick={() => {
-                    window.print();
-                    setBrochureOpen(false);
-                  }}
-                  className="bg-slate-900 hover:bg-slate-800 text-white py-3.5 rounded-xl font-bold text-xs cursor-pointer transition flex items-center justify-center gap-1.5"
-                >
-                  <Download className="w-4 h-4" />
-                  Print Page PDF
-                </button>
-                <button 
-                  onClick={() => setBrochureOpen(false)}
-                  className="bg-teal-600 hover:bg-teal-700 text-white py-3.5 rounded-xl font-bold text-xs cursor-pointer transition"
-                >
-                  Close Preview
-                </button>
-              </div>
-
-            </div>
-
-          </div>
-        </div>
-      )}
 
       {/* SECURE LIGHTBOX PICTURE POPUP MODAL */}
       {lightboxImage && (
