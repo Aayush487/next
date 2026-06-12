@@ -1080,10 +1080,10 @@ export default function App() {
         <div className="absolute inset-0 z-0 bg-grid-white opacity-5"></div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="grid grid-cols-1 gap-12 items-center">
             
             {/* Left side text info */}
-            <div className="lg:col-span-7">
+            <div className="w-full">
               <span className="text-xs uppercase font-extrabold tracking-widest text-teal-400 block mb-2">Maximum Vigilance</span>
               <h2 className="text-3xl md:text-5xl font-black tracking-tight leading-none mb-6">
                 Your Safety Is Our <span className="text-teal-400 font-serif italic">Absolute Priority</span>
@@ -1092,7 +1092,7 @@ export default function App() {
                 At NextGen Living, resident safety always comes first. We employ multi-tiered high-tech and manual surveillance protocols to create a peace-of-mind study environment for candidates and their worrying parents.
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {[
                   { title: "Biometric Fingerprint Entry", icon: "🔐", desc: "No unauthorized strangers can tail residents inside our hostel lobby." },
                   { title: "24/7 CCTV Monitoring", icon: "📹", desc: "Digital video data feed streamed directly to control rooms." },
@@ -1112,43 +1112,6 @@ export default function App() {
                   </div>
                 ))}
               </div>
-            </div>
-
-            {/* Right side live monitoring block illustration */}
-            <div className="lg:col-span-5 bg-slate-900 border border-slate-800 p-6 md:p-8 rounded-3xl shadow-2xl">
-              <div className="flex justify-between items-center mb-6">
-                <div className="flex items-center gap-2">
-                  <div className="w-2.5 h-2.5 bg-rose-600 rounded-full animate-ping"></div>
-                  <span className="text-xs font-black uppercase text-rose-500 font-mono">Live Secure Monitor</span>
-                </div>
-                <span className="text-[10px] text-slate-500 font-mono">Status: Secure Grid Active</span>
-              </div>
-              
-              <div className="grid grid-cols-2 gap-3 mb-6">
-                <div className="h-32 bg-slate-950 rounded-xl relative overflow-hidden group">
-                  <img src="https://images.unsplash.com/photo-1549556250-3a54979999e7?auto=format&fit=crop&q=80&w=200" alt="Lobby gate cam" className="w-full h-full object-cover brightness-75 group-hover:scale-102 transition" />
-                  <span className="absolute bottom-2 left-2 bg-slate-900/90 text-white font-mono text-[9px] px-1.5 py-0.5 rounded">CAM 01 // MAIN LOBBY</span>
-                </div>
-                <div className="h-32 bg-slate-950 rounded-xl relative overflow-hidden group">
-                  <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&q=80&w=200" alt="Biometrics entry cam" className="w-full h-full object-cover brightness-75 group-hover:scale-102 transition" />
-                  <span className="absolute bottom-2 left-2 bg-slate-900/90 text-white font-mono text-[9px] px-1.5 py-0.5 rounded">CAM 02 // BIOMETRIC</span>
-                </div>
-                <div className="h-32 bg-slate-950 rounded-xl relative overflow-hidden group">
-                  <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=200" alt="Common areas cam" className="w-full h-full object-cover brightness-75 group-hover:scale-102 transition" />
-                  <span className="absolute bottom-2 left-2 bg-slate-900/90 text-white font-mono text-[9px] px-1.5 py-0.5 rounded">CAM 03 // LOUNGE</span>
-                </div>
-                <div className="h-32 bg-slate-950 rounded-xl relative overflow-hidden group">
-                  <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=200" alt="Boundary cam" className="w-full h-full object-cover brightness-75 group-hover:scale-102 transition" />
-                  <span className="absolute bottom-2 left-2 bg-slate-900/90 text-white font-mono text-[9px] px-1.5 py-0.5 rounded">CAM 04 // EXTERIOR GATES</span>
-                </div>
-              </div>
-
-              <a 
-                href="tel:+919888888888" 
-                className="w-full bg-teal-600 hover:bg-teal-500 py-3 rounded-xl text-center font-bold text-xs block transition duration-200"
-              >
-                📞 Direct Urgent Security Helpline
-              </a>
             </div>
 
           </div>
