@@ -42,10 +42,7 @@ import {
   Grid,
   Map,
   DollarSign,
-  AlertTriangle,
-  MessageCircle,
-  MessageSquare,
-  Whatsapp
+  AlertTriangle
 } from "lucide-react";
 
 // Types corresponding to properties
@@ -536,8 +533,7 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-4 rounded-xl text-sm transition-all duration-200 hover:-translate-y-0.5 active:scale-95 flex items-center gap-2"
                 >
-                  <Whatsapp className="w-4 h-4" />
-                  WhatsApp Us
+                  💬 WhatsApp Us
                 </a>
               </div>
 
@@ -1422,7 +1418,7 @@ export default function App() {
                   </div>
                 </div>
                 <div className="flex gap-3 items-start text-sm pt-2 border-t border-slate-100">
-                  <Whatsapp className="w-5 h-5 text-teal-600 shrink-0 mt-0.5" />
+                  <Whatsapp className="text-lg shrink-0 mt-0.5 text-teal-600" />
                   <div>
                     <strong className="block text-slate-900">WhatsApp</strong>
                     <a href="https://wa.me/917666264980?text=We%20Are%20looking%20Hostel" target="_blank" rel="noopener noreferrer" className="text-teal-600 text-xs font-bold hover:underline font-mono">
@@ -1616,8 +1612,7 @@ export default function App() {
               rel="noopener noreferrer"
               className="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-6 py-3.5 rounded-xl tracking-wider uppercase transition inline-flex items-center gap-1.5"
             >
-              <Whatsapp className="w-4 h-4" />
-              WhatsApp Us
+              💬 WhatsApp Us
             </a>
             <a 
               href="https://maps.google.com/?q=Symbiosis+Infotech+Campus+Hinjawadi+Pune" 
@@ -1689,7 +1684,7 @@ export default function App() {
           <span className="absolute right-14 bg-emerald-950 text-white text-[10px] py-1 px-2.5 rounded-lg opacity-0 group-hover:opacity-100 transition whitespace-nowrap font-bold">
             Chat on WhatsApp
           </span>
-          <Whatsapp className="w-6 h-6" />
+          <Whatsapp className="text-lg" />
         </a>
 
         <a 
