@@ -5,6 +5,7 @@
 
 import React, { useState, useEffect } from "react";
 import logo from "./assets/images/logo.png";
+import anuragImage from "./assets/images/anurag.png";
 import pratibhaAnganBuilding from "./assets/Pratibha Angan/Building Pratibha Angan.png";
 import pratibhaAnganRoom1 from "./assets/Pratibha Angan/Room 1 Pratibha Angan.png";
 import pratibhaAnganRoom2 from "./assets/Pratibha Angan/Room 2 Pritibha angan.png";
@@ -600,24 +601,15 @@ export default function App() {
             
             {/* Left Column (Creative Grid of Pictures and Badges) */}
             <div className="lg:col-span-5 relative">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl">
-                <img 
-                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=800" 
-                  alt="Students relaxing at NextGen Living communal spaces" 
-                  className="w-full h-[450px] object-cover object-center"
-                />
-                <div className="absolute inset-0 bg-teal-900/10"></div>
-                
-                {/* Year established badge */}
-                <div className="absolute bottom-6 left-6 right-6 bg-slate-900/95 backdrop-blur-md py-4 px-6 rounded-2xl shadow-xl border border-white/10 flex items-center gap-4 text-white">
-                  <span className="text-4xl font-black text-teal-400 font-serif">100%</span>
-                  <div className="text-xs text-slate-300 leading-tight">
-                    <span className="font-bold block text-white text-sm">Hassle-Free Staying</span>
-                    No brokerage or hidden charges. Standard direct PG pricing structures.
-                  </div>
+                <div className="relative rounded-3xl overflow-hidden shadow-2xl">
+                  <img 
+                    src={anuragImage} 
+                    alt="Anurag" 
+                    className="w-full h-[450px] object-cover object-center"
+                  />
+                  <div className="absolute inset-0 bg-teal-900/10"></div>
                 </div>
               </div>
-            </div>
 
             {/* Right Column (Text details about us) */}
             <div className="lg:col-span-7">
