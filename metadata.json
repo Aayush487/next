@@ -1,0 +1,6 @@
+{
+  "name": "NextGen Living Pune",
+  "description": "Premium Boys & Girls Hostel Accommodation in Pune. Safe, comfortable, and affordable living for students and working professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
