@@ -12,8 +12,12 @@ import pratibhaAnganOpenSpace1 from "./assets/Pratibha Angan/open space  Pratibh
 import pratibhaAnganOpenSpace2 from "./assets/Pratibha Angan/Open space 2 pratibha angan.png";
 import pratibhaAnganKitchen from "./assets/Pratibha Angan/Kitchen Pratibha Angan.png";
 import pratibhaAnganBalcony from "./assets/Pratibha Angan/balconi Pratibha angan.png";
-import tejaShreeImage from "./assets/Teja Shree Sadan/Building Teja Shree Sadan.png";
-import yashwantApartmentImage from "./assets/Yashwant Apartment/Building Yashwant Apartment.png";
+import tejaShreeBuilding from "./assets/Teja Shree Sadan/Building Teja Shree Sadan.png";
+import tejaShreeRoom1 from "./assets/Teja Shree Sadan/Room1 Teja Shree Sadan.png";
+import tejaShreeRoom2 from "./assets/Teja Shree Sadan/Room2 Teja Shree Sadan.png";
+import yashwantApartmentBuilding from "./assets/Yashwant Apartment/Building Yashwant Apartment.png";
+import yashwantApartmentRoom1 from "./assets/Yashwant Apartment/Room 1 Yashwant Apartment.png";
+import yashwantApartmentRoom2 from "./assets/Yashwant Apartment/Room 2 Yashwant Apartment.png";
 import atulPlazaImage from "./assets/Atul Plaza/Building Atul Plaza.jpeg";
 import atulPlazaRoom1 from "./assets/Atul Plaza/Room.jpeg";
 import atulPlazaRoom2 from "./assets/Atul Plaza/Room2.jpeg";
@@ -145,7 +149,7 @@ export default function App() {
       pricing: "Starting From ₹5,000/Month",
       address: "Atul Plaza, Near Bharati Vidyapeeth University Campus, Katraj, Pune, Maharashtra 411046",
       landmark: "Near Bharati Vidyapeeth Campus Main Gate",
-      googleMapLink: "https://maps.google.com/?q=Bharati+Vidyapeeth+Katraj+Pune",
+      googleMapLink: "https://maps.app.goo.gl/zxUuRx9BNQKht82a6",
       spotsLeft: 3
     },
     {
@@ -168,14 +172,14 @@ export default function App() {
       pricing: "Starting From ₹5,000/Month",
       address: "Pratibha Angan, Near Symbiosis Institute of Technology, Hinjawadi Phase 1, Pune, Maharashtra 411057",
       landmark: "Opposite Symbiosis Hinjawadi Campus Gate No 2",
-      googleMapLink: "https://maps.google.com/?q=Symbiosis+Infotech+Campus+Hinjawadi+Pune",
+      googleMapLink: "https://maps.app.goo.gl/uxtrsDVaKf2Jz9YWA",
       spotsLeft: 5
     },
     {
       id: "yashwant-apartment",
       name: "Yashwant Apartment – Lucky Boys Hostel",
       gender: "Boys",
-      photo: yashwantApartmentImage,
+      photo: yashwantApartmentBuilding,
       about: "Yashwant Apartment offers modern hostel accommodation with comfortable rooms and excellent facilities. Residents enjoy a clean, secure, and peaceful environment suitable for competitive exam preparation and corporate shift working.",
       facilities: [
         "Fully Furnished Rooms",
@@ -191,14 +195,14 @@ export default function App() {
       pricing: "Starting From ₹5,000/Month",
       address: "Yashwant Apartment, Opp. VIT College Road, Bibwewadi, Pune, Maharashtra 411037",
       landmark: "2 Mins walk from VIT College Ground",
-      googleMapLink: "https://maps.google.com/?q=VIT+College+Bibwewadi+Pune",
+      googleMapLink: "https://maps.app.goo.gl/aWC153YGLRxpMFdSA",
       spotsLeft: 2
     },
     {
       id: "teja-shree",
       name: "Teja Shree Sadan – Lucky Boys Hostel",
       gender: "Boys",
-      photo: tejaShreeImage,
+      photo: tejaShreeBuilding,
       about: "Teja Shree Sadan is designed to provide a comfortable and secure living experience for students and professionals. With modern facilities, study-focused layouts and excellent security measures, residents enjoy a completely worry-free stay.",
       facilities: [
         "Comfortable Furnished Rooms",
@@ -214,7 +218,7 @@ export default function App() {
       pricing: "Starting From ₹5,000/Month",
       address: "Teja Shree Sadan, Akurdi Chowk, Near D.Y. Patil International University, Pune, Maharashtra 411035",
       landmark: "Near Akurdi Railway Station Road",
-      googleMapLink: "https://maps.google.com/?q=DY+Patil+University+Akurdi+Pune",
+      googleMapLink: "https://maps.app.goo.gl/o4ngYVM6MKVQncf86",
       spotsLeft: 6
     }
   ];
@@ -235,13 +239,13 @@ export default function App() {
     { id: 10, hostel: "pratibha-angan", url: pratibhaAnganKitchen, title: "Kitchen" },
     { id: 11, hostel: "pratibha-angan", url: pratibhaAnganBalcony, title: "Balcony" },
     // Yashwant Apartment Photos
-    { id: 12, hostel: "yashwant-apartment", url: yashwantApartmentImage, title: "Yashwant Apartment Exterior" },
-    { id: 13, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&q=80&w=600", title: "Dining Area" },
-    { id: 14, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&q=80&w=600", title: "CCTV Monitoring" },
+    { id: 12, hostel: "yashwant-apartment", url: yashwantApartmentBuilding, title: "Yashwant Apartment Exterior" },
+    { id: 13, hostel: "yashwant-apartment", url: yashwantApartmentRoom1, title: "Room 1" },
+    { id: 14, hostel: "yashwant-apartment", url: yashwantApartmentRoom2, title: "Room 2" },
     // Teja Shree Sadan Photos
-    { id: 15, hostel: "teja-shree", url: tejaShreeImage, title: "Teja Shree Sadan Exterior" },
-    { id: 16, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600", title: "Boys Hostel Room" },
-    { id: 17, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600", title: "Study Area" }
+    { id: 15, hostel: "teja-shree", url: tejaShreeBuilding, title: "Teja Shree Sadan Exterior" },
+    { id: 16, hostel: "teja-shree", url: tejaShreeRoom1, title: "Room 1" },
+    { id: 17, hostel: "teja-shree", url: tejaShreeRoom2, title: "Room 2" }
   ];
 
   // Testimonials
