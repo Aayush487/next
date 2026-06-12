@@ -5,6 +5,9 @@
 
 import React, { useState, useEffect } from "react";
 import logo from "./assets/images/logo.png";
+import pratibhaAnganImage from "./assets/Pratibha Angan/Building Pratibha Angan.png";
+import tejaShreeImage from "./assets/Teja Shree Sadan/Building Teja Shree Sadan.png";
+import yashwantApartmentImage from "./assets/Yashwant Apartment/Building Yashwant Apartment.png";
 import { 
   Phone, 
   Mail, 
@@ -139,7 +142,7 @@ export default function App() {
       id: "pratibha-angan",
       name: "Pratibha Angan – Lucky Boys Hostel",
       gender: "Boys",
-      photo: "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&q=80&w=800",
+      photo: pratibhaAnganImage,
       about: "Pratibha Angan provides comfortable and affordable accommodation for boys with spacious rooms, modern amenities, and a disciplined environment. The hostel is ideal for students and working professionals looking for a safe and productive place to stay.",
       facilities: [
         "Fully Furnished Rooms",
@@ -162,7 +165,7 @@ export default function App() {
       id: "yashwant-apartment",
       name: "Yashwant Apartment – Lucky Boys Hostel",
       gender: "Boys",
-      photo: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&q=80&w=800",
+      photo: yashwantApartmentImage,
       about: "Yashwant Apartment offers modern hostel accommodation with comfortable rooms and excellent facilities. Residents enjoy a clean, secure, and peaceful environment suitable for competitive exam preparation and corporate shift working.",
       facilities: [
         "Fully Furnished Rooms",
@@ -185,7 +188,7 @@ export default function App() {
       id: "teja-shree",
       name: "Teja Shree Sadan – Lucky Boys Hostel",
       gender: "Boys",
-      photo: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800",
+      photo: tejaShreeImage,
       about: "Teja Shree Sadan is designed to provide a comfortable and secure living experience for students and professionals. With modern facilities, study-focused layouts and excellent security measures, residents enjoy a completely worry-free stay.",
       facilities: [
         "Comfortable Furnished Rooms",
@@ -213,15 +216,15 @@ export default function App() {
     { id: 2, hostel: "atul-plaza", url: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=600", title: "Girls Hostel Room" },
     { id: 3, hostel: "atul-plaza", url: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600", title: "Study Area" },
     // Pratibha Angan Photos
-    { id: 4, hostel: "pratibha-angan", url: "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&q=80&w=600", title: "Pratibha Angan Exterior" },
+    { id: 4, hostel: "pratibha-angan", url: pratibhaAnganImage, title: "Pratibha Angan Exterior" },
     { id: 5, hostel: "pratibha-angan", url: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=600", title: "Common Lounge" },
     { id: 6, hostel: "pratibha-angan", url: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&q=80&w=600", title: "Biometric Entry" },
     // Yashwant Apartment Photos
-    { id: 7, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&q=80&w=600", title: "Yashwant Apartment Exterior" },
+    { id: 7, hostel: "yashwant-apartment", url: yashwantApartmentImage, title: "Yashwant Apartment Exterior" },
     { id: 8, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&q=80&w=600", title: "Dining Area" },
     { id: 9, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&q=80&w=600", title: "CCTV Monitoring" },
     // Teja Shree Sadan Photos
-    { id: 10, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=600", title: "Teja Shree Sadan Exterior" },
+    { id: 10, hostel: "teja-shree", url: tejaShreeImage, title: "Teja Shree Sadan Exterior" },
     { id: 11, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600", title: "Boys Hostel Room" },
     { id: 12, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600", title: "Study Area" }
   ];
