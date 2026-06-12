@@ -257,7 +257,6 @@ export default function App() {
   const faqs = [
     { q: "What is the starting rent?", a: "The rent starts from ₹5,000/month for standard sharing options depending on the chosen property." },
     { q: "Is Wi-Fi available?", a: "Yes, we provide unlimited high-speed fiber Wi-Fi throughout the entire hostel premises." },
-    { q: "Is security available 24/7?", a: "Absolutely. We employ round-the-clock manual security guards, robust 24/7 CCTV surveillance cameras, and advanced biometric fingerprint entry portals." },
     { q: "Are rooms furnished?", a: "Yes, all our study rooms are fully furnished with premium comfortable beds, mattresses, spacious cupboards, dedicated study tables, and comfortable chairs." },
     { q: "Is housekeeping provided?", a: "Yes, we have dedicated cleaning staff scheduling daily professional cleaning for all washrooms, lobbies, common halls, and study rooms." },
     { q: "Who can stay?", a: "We accommodate registered college students, coaching aspirants, and working corporate professionals after quick verification." }
