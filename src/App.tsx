@@ -86,8 +86,8 @@ export default function App() {
   const [activeFaq, setActiveFaq] = useState<number | null>(null);
   const [genderFilter, setGenderFilter] = useState<'all' | 'Boys' | 'Girls'>('all');
   
-  // Gallery category state
-  const [galleryCategory, setGalleryCategory] = useState<'all' | 'building' | 'rooms' | 'study' | 'common' | 'security'>('all');
+  // Gallery hostel filter state
+  const [galleryHostel, setGalleryHostel] = useState<'atul-plaza' | 'pratibha-angan' | 'yashwant-apartment' | 'teja-shree'>('atul-plaza');
 
   // Interactive Calculator State
   const [calcProperty, setCalcProperty] = useState<string>("atul-plaza");
@@ -206,20 +206,24 @@ export default function App() {
     }
   ];
 
-  // Curated high-res images representing gallery categories
+  // Gallery images - replace these with your hostel photos!
   const galleryImages = [
-    { id: 1, category: "building", url: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600", title: "Premium Exterior Façade" },
-    { id: 2, category: "rooms", url: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=600", title: "Modern Fully Furnished Bedroom" },
-    { id: 3, category: "study", url: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600", title: "Quiet Library & Study Zone" },
-    { id: 4, category: "common", url: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=600", title: "Common Sitting Lounge" },
-    { id: 5, category: "common", url: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&q=80&w=600", title: "Rooftop Airing Deck" },
-    { id: 6, category: "security", url: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&q=80&w=600", title: "Biometric Access Terminal" },
-    { id: 7, category: "rooms", url: "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&q=80&w=600", title: "Premium Single Bunk Setup" },
-    { id: 8, category: "study", url: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=600", title: "Collaborative Study Area" },
-    { id: 9, category: "security", url: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&q=80&w=600", title: "CCTV Digital Control Station" },
-    { id: 10, category: "common", url: "https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&q=80&w=600", title: "Clean Dining Hall" },
-    { id: 11, category: "building", url: "https://images.unsplash.com/photo-1549556250-3a54979999e7?auto=format&fit=crop&q=80&w=600", title: "Hostel Lobby & Reception" },
-    { id: 12, category: "rooms", url: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600", title: "Hygienic Tiled Bathroom" }
+    // Atul Plaza Photos
+    { id: 1, hostel: "atul-plaza", url: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600", title: "Atul Plaza Exterior" },
+    { id: 2, hostel: "atul-plaza", url: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=600", title: "Girls Hostel Room" },
+    { id: 3, hostel: "atul-plaza", url: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600", title: "Study Area" },
+    // Pratibha Angan Photos
+    { id: 4, hostel: "pratibha-angan", url: "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&q=80&w=600", title: "Pratibha Angan Exterior" },
+    { id: 5, hostel: "pratibha-angan", url: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=600", title: "Common Lounge" },
+    { id: 6, hostel: "pratibha-angan", url: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&q=80&w=600", title: "Biometric Entry" },
+    // Yashwant Apartment Photos
+    { id: 7, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&q=80&w=600", title: "Yashwant Apartment Exterior" },
+    { id: 8, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&q=80&w=600", title: "Dining Area" },
+    { id: 9, hostel: "yashwant-apartment", url: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&q=80&w=600", title: "CCTV Monitoring" },
+    // Teja Shree Sadan Photos
+    { id: 10, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=600", title: "Teja Shree Sadan Exterior" },
+    { id: 11, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600", title: "Boys Hostel Room" },
+    { id: 12, hostel: "teja-shree", url: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600", title: "Study Area" }
   ];
 
   // Testimonials
@@ -373,9 +377,7 @@ export default function App() {
     ? hostels 
     : hostels.filter(h => h.gender === genderFilter);
 
-  const filteredGallery = galleryCategory === 'all'
-    ? galleryImages
-    : galleryImages.filter(g => g.category === galleryCategory);
+  const filteredGallery = galleryImages.filter(g => g.hostel === galleryHostel);
 
   return (
     <div className="bg-[#FAF9F6] text-slate-800 font-sans min-h-screen selection:bg-teal-600 selection:text-white smooth-scroll">
@@ -1074,26 +1076,24 @@ export default function App() {
             </p>
           </div>
 
-          {/* Category Filter Pills */}
+          {/* Hostel Filter Pills */}
           <div className="flex flex-wrap items-center justify-center gap-1.5 mb-10">
             {[
-              { id: 'all', label: 'All Photos' },
-              { id: 'building', label: 'Building Exterior' },
-              { id: 'rooms', label: 'Bedrooms' },
-              { id: 'study', label: 'Study Areas' },
-              { id: 'common', label: 'Common & Dinings' },
-              { id: 'security', label: 'Security Systems' }
-            ].map(cat => (
+              { id: 'atul-plaza', label: 'Atul Plaza' },
+              { id: 'pratibha-angan', label: 'Pratibha Angan' },
+              { id: 'yashwant-apartment', label: 'Yashwant Apartment' },
+              { id: 'teja-shree', label: 'Teja Shree Sadan' }
+            ].map(filter => (
               <button
-                key={cat.id}
-                onClick={() => setGalleryCategory(cat.id as any)}
+                key={filter.id}
+                onClick={() => setGalleryHostel(filter.id as any)}
                 className={`px-4.5 py-2 font-bold text-xs rounded-full transition cursor-pointer ${
-                  galleryCategory === cat.id 
+                  galleryHostel === filter.id 
                     ? 'bg-slate-900 text-white shadow-md' 
                     : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                 }`}
               >
-                {cat.label}
+                {filter.label}
               </button>
             ))}
           </div>
