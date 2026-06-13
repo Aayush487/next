@@ -608,6 +608,9 @@ export default function App() {
                     className="w-full h-[450px] object-cover object-center"
                   />
                   <div className="absolute inset-0 bg-teal-900/10"></div>
+                  <div className="absolute bottom-6 right-6 text-right">
+                    <h3 className="text-white text-xl md:text-2xl font-bold drop-shadow-lg">Anurag Khanna</h3>
+                  </div>
                 </div>
               </div>
 
