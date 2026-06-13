@@ -254,7 +254,7 @@ export default function App() {
     {
       id: 1,
       name: "Aditya Jadav",
-      role: "Student, VIT Pune",
+      role: "Student, Dy Patil Pune",
       text: "The study rooms are exceptionally quiet, and fingerprint entry ensures absolute safety. Daily housekeeping team sweeps the bathroom nicely. Perfect hostel at starting price of 5,000.",
       rating: 5,
       avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=120"
