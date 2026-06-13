@@ -1390,11 +1390,11 @@ export default function App() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          {/* Top Row: Office Coordinates + Google Maps */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-12 items-stretch">
             
-            {/* Left Column (Address, Phone, Maps panel) */}
-            <div className="lg:col-span-5 space-y-6">
-              
+            {/* Left: Office Coordinates */}
+            <div className="lg:col-span-5">
               <div className="bg-white p-6 rounded-3xl border border-slate-200/60 shadow-sm space-y-5">
                 <h3 className="font-black text-slate-950 text-lg mb-4 flex items-center gap-2">
                   <span>📍</span> Office Coordinates
@@ -1442,8 +1442,8 @@ export default function App() {
                   <Mail className="w-5 h-5 text-teal-600 shrink-0 mt-0.5" />
                   <div>
                     <strong className="block text-slate-900">General Enquiries Email ID</strong>
-                    <a href="mailto:info@nextgenliving.in" className="text-teal-600 text-xs font-bold hover:underline">
-                      info@nextgenliving.in
+                    <a href="mailto:nextgenlivingpune@gmail.com" className="text-teal-600 text-xs font-bold hover:underline">
+                      nextgenlivingpune@gmail.com
                     </a>
                   </div>
                 </div>
@@ -1456,144 +1456,126 @@ export default function App() {
                   </div>
                 </div>
               </div>
+            </div>
 
-              {/* Curated visual mock map representing Pune branches of NextGen */}
-              <div className="bg-slate-900 text-white rounded-3xl overflow-hidden p-6 relative h-64 border border-slate-800 shadow-xl flex flex-col justify-end">
-                <div className="absolute inset-0 opacity-40">
-                  <img 
-                    src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=600" 
-                    alt="Pune Map Layout representation" 
-                    className="w-full h-full object-cover filter grayscale contrast-125"
+            {/* Right: Google Maps Embed */}
+            <div className="lg:col-span-7">
+              <div className="bg-white p-6 rounded-3xl border border-slate-200/60 shadow-sm">
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d236.27865190432578!2d73.754393!3d18.6434134!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9002c0b9837%3A0xac6d5ae52e882c68!2sLucky%20Girls%20Hostel!5e0!3m2!1sen!2sin!4v1781360693258!5m2!1sen!2sin" 
+                  className="w-full h-[550px]"
+                  style={{border:0}} 
+                  allowFullScreen 
+                  loading="lazy" 
+                  referrerPolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+
+          </div>
+
+          {/* Bottom Row: Contact Form (full width) */}
+          <div className="bg-white border border-slate-200 p-8 rounded-3xl shadow-sm">
+            <h3 className="font-black text-slate-950 text-lg mb-6 flex items-center gap-2">
+              <span>✉️</span> Submit Reservation Inquiry
+            </h3>
+
+            <form onSubmit={handleFormSubmit} className="space-y-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Your Full Name *</label>
+                  <input 
+                    type="text"
+                    required
+                    value={inquiryForm.name}
+                    onChange={(e) => setInquiryForm(prev => ({ ...prev, name: e.target.value }))}
+                    placeholder="e.g. Amit Kulkarni"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
                   />
                 </div>
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/40 to-transparent"></div>
-                
-                <div className="relative z-10">
-                  <span className="text-[10px] uppercase font-bold tracking-widest text-teal-400 block mb-1">Open Street Map Grid</span>
-                  <h4 className="text-sm font-black text-white">Katraj & Hinjawadi Branches Connected</h4>
-                  <p className="text-xs text-slate-400 mt-1">Showing 4 Lucky Boys & Girls hostels within Pune limits.</p>
-                  
-                  <div className="mt-4 flex gap-2">
-                    <a 
-                      href="https://maps.app.goo.gl/XxUBVNf8ChJGMNBz6"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-teal-600 hover:bg-teal-500 text-white text-[11px] font-bold px-3 py-2 rounded-lg transition"
-                    >
-                      Get Driving Directions ➔
-                    </a>
-                  </div>
+                <div>
+                  <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Active Mobile Phone *</label>
+                  <input 
+                    type="tel"
+                    required
+                    value={inquiryForm.phone}
+                    onChange={(e) => setInquiryForm(prev => ({ ...prev, phone: e.target.value }))}
+                    placeholder="e.g. +91 98765 43210"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
+                  />
                 </div>
               </div>
 
-            </div>
-
-            {/* Right Column (Highly polished Contact Form) */}
-            <div className="lg:col-span-7">
-              <div className="bg-white border border-slate-200 p-8 rounded-3xl shadow-sm">
-                <h3 className="font-black text-slate-950 text-lg mb-6 flex items-center gap-2">
-                  <span>✉️</span> Submit Reservation Inquiry
-                </h3>
-
-                <form onSubmit={handleFormSubmit} className="space-y-4">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Your Full Name *</label>
-                      <input 
-                        type="text"
-                        required
-                        value={inquiryForm.name}
-                        onChange={(e) => setInquiryForm(prev => ({ ...prev, name: e.target.value }))}
-                        placeholder="e.g. Amit Kulkarni"
-                        className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Active Mobile Phone *</label>
-                      <input 
-                        type="tel"
-                        required
-                        value={inquiryForm.phone}
-                        onChange={(e) => setInquiryForm(prev => ({ ...prev, phone: e.target.value }))}
-                        placeholder="e.g. +91 98765 43210"
-                        className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Email Id (Optional)</label>
-                      <input 
-                        type="email"
-                        value={inquiryForm.email}
-                        onChange={(e) => setInquiryForm(prev => ({ ...prev, email: e.target.value }))}
-                        placeholder="e.g. info@domain.com"
-                        className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">College OR Office Name</label>
-                      <input 
-                        type="text"
-                        value={inquiryForm.collegeOrOffice}
-                        onChange={(e) => setInquiryForm(prev => ({ ...prev, collegeOrOffice: e.target.value }))}
-                        placeholder="e.g. Symbiosis College, Pune"
-                        className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Preferred Hostel Branch</label>
-                      <select
-                        value={inquiryForm.hostelPreference}
-                        onChange={(e) => setInquiryForm(prev => ({ ...prev, hostelPreference: e.target.value }))}
-                        className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
-                      >
-                        {hostels.map((h, i) => (
-                          <option key={i} value={h.name}>{h.name}</option>
-                        ))}
-                      </select>
-                    </div>
-
-                    <div>
-                      <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Room Preference</label>
-                      <select
-                        value={inquiryForm.roomPreference}
-                        onChange={(e) => setInquiryForm(prev => ({ ...prev, roomPreference: e.target.value }))}
-                        className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
-                      >
-                        <option value="2 Sharing Room">👭 2 Sharing Room</option>
-                        <option value="Single Furnished Custom">👤 Single Private Bed</option>
-                        <option value="Collab Multi-beds">👥 Bunk Beds Cluster</option>
-                      </select>
-                    </div>
-                  </div>
-
-                  <div>
-                    <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Custom message details:</label>
-                    <textarea 
-                      rows={4}
-                      value={inquiryForm.message}
-                      onChange={(e) => setInquiryForm(prev => ({ ...prev, message: e.target.value }))}
-                      placeholder="e.g., Any diet guidelines, expected date of shifting, or details about the security deposit."
-                      className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
-                    ></textarea>
-                  </div>
-
-                  <button 
-                    type="submit"
-                    className="w-full bg-slate-950 hover:bg-teal-600 text-white font-extrabold uppercase py-4 rounded-xl text-xs tracking-wider transition duration-300 cursor-pointer flex items-center justify-center gap-2"
-                  >
-                    <Send className="w-4 h-4" />
-                    Submit Secure Inquiry Form
-                  </button>
-                </form>
-
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Email Id (Optional)</label>
+                  <input 
+                    type="email"
+                    value={inquiryForm.email}
+                    onChange={(e) => setInquiryForm(prev => ({ ...prev, email: e.target.value }))}
+                    placeholder="e.g. info@domain.com"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
+                  />
+                </div>
+                <div>
+                  <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">College OR Office Name</label>
+                  <input 
+                    type="text"
+                    value={inquiryForm.collegeOrOffice}
+                    onChange={(e) => setInquiryForm(prev => ({ ...prev, collegeOrOffice: e.target.value }))}
+                    placeholder="e.g. Symbiosis College, Pune"
+                    className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
+                  />
+                </div>
               </div>
-            </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Preferred Hostel Branch</label>
+                  <select
+                    value={inquiryForm.hostelPreference}
+                    onChange={(e) => setInquiryForm(prev => ({ ...prev, hostelPreference: e.target.value }))}
+                    className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
+                  >
+                    {hostels.map((h, i) => (
+                      <option key={i} value={h.name}>{h.name}</option>
+                    ))}
+                  </select>
+                </div>
+
+                <div>
+                  <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Room Preference</label>
+                  <select
+                    value={inquiryForm.roomPreference}
+                    onChange={(e) => setInquiryForm(prev => ({ ...prev, roomPreference: e.target.value }))}
+                    className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
+                  >
+                    <option value="2 Sharing Room">👭 2 Sharing Room</option>
+                    <option value="Single Furnished Custom">👤 Single Private Bed</option>
+                    <option value="Collab Multi-beds">👥 Bunk Beds Cluster</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Custom message details:</label>
+                <textarea 
+                  rows={4}
+                  value={inquiryForm.message}
+                  onChange={(e) => setInquiryForm(prev => ({ ...prev, message: e.target.value }))}
+                  placeholder="e.g., Any diet guidelines, expected date of shifting, or details about the security deposit."
+                  className="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs md:text-sm focus:border-teal-500 focus:bg-white focus:outline-none"
+                ></textarea>
+              </div>
+
+              <button 
+                type="submit"
+                className="w-full bg-slate-950 hover:bg-teal-600 text-white font-extrabold uppercase py-4 rounded-xl text-xs tracking-wider transition duration-300 cursor-pointer flex items-center justify-center gap-2"
+              >
+                <Send className="w-4 h-4" />
+                Submit Secure Inquiry Form
+              </button>
+            </form>
 
           </div>
 
