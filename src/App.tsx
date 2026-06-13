@@ -269,8 +269,8 @@ export default function App() {
     },
     {
       id: 3,
-      name: "Nikhil Joshi",
-      role: "Resident, Yashwant Apartment",
+      name: "Krish Joshi",
+      role: "Student, Dy Patil Pune",
       text: "Unlimited high-speed Wi-Fi, drinking water geyser, and very proactive support. This feels premium yet budget-friendly. Strongly recommended for working guys.",
       rating: 5,
       avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120"
