@@ -1637,53 +1637,109 @@ export default function App() {
         </div>
       </section>
 
-      {/* SWISS BRANDING FOOTER */}
-      <footer className="bg-slate-900 text-[#E5E4E2] py-12 px-4 border-t border-slate-800 text-xs md:text-sm">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+      {/* PROFESSIONAL BRANDING FOOTER */}
+      <footer className="bg-slate-950 text-[#E5E4E2] py-16 px-4 border-t border-slate-800 text-xs md:text-sm">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mb-12">
+          
+          {/* Column 1: About NextGen with Logo */}
           <div>
-            <h4 className="font-extrabold text-white text-base mb-3 flex items-center gap-2">
-              <Compass className="w-5 h-5 text-teal-400 rotate-45" /> NextGen Living
+            <h4 className="font-extrabold text-white text-xl mb-4 flex items-center gap-3">
+              <Compass className="w-7 h-7 text-teal-400 rotate-45" /> NextGen Living
             </h4>
-            <p className="text-slate-400 text-xs leading-relaxed max-w-sm">
-              Providing premium student PG and corporate boys & girls rooms across multiple landmarks in Pune, Maharashtra.
+            <p className="text-slate-400 text-sm leading-relaxed mb-6">
+              Providing premium student PG and corporate boys & girls rooms across multiple landmarks in Pune, Maharashtra with complete safety and comfort.
             </p>
           </div>
+
+          {/* Column 2: All PG Names */}
           <div>
-            <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-3">Pune Landmarks Connected</h4>
-            <ul className="text-slate-400 text-xs space-y-2">
-              <li>• Bhondwe Corner (Opposite Pradeep Sweets)</li>
-              <li>• Behind Ojjos Hospital</li>
-              <li>• D.Y. Patil College Road, Sector 32</li>
-              <li>• Akurdi (Near D.Y. Patil International University)</li>
+            <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-5 pb-2 border-b border-slate-800">Our Properties</h4>
+            <ul className="text-slate-300 text-sm space-y-3">
+              <li className="flex items-center gap-2">
+                <span className="w-1.5 h-1.5 bg-teal-400 rounded-full"></span>
+                Atul Plaza – Lucky Girls Hostel
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="w-1.5 h-1.5 bg-teal-400 rounded-full"></span>
+                Pratibha Angan – Lucky Boys Hostel
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="w-1.5 h-1.5 bg-teal-400 rounded-full"></span>
+                Yashwant Apartment – Lucky Boys Hostel
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="w-1.5 h-1.5 bg-teal-400 rounded-full"></span>
+                Teja Shree Sadan – Lucky Boys Hostel
+              </li>
             </ul>
           </div>
+
+          {/* Column 3: Address and Social Media */}
           <div>
-            <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-3">Follow Us</h4>
-            <div className="flex gap-4 text-xs font-semibold">
-              <a href="#" className="hover:text-teal-400 text-slate-300">Instagram</a>
-              <span className="text-slate-700">|</span>
-              <a href="#" className="hover:text-teal-400 text-slate-300">Facebook</a>
-              <span className="text-slate-700">|</span>
-              <a href="#" className="hover:text-teal-400 text-slate-300">YouTube</a>
+            <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-5 pb-2 border-b border-slate-800">Get in Touch</h4>
+            
+            {/* Address */}
+            <div className="mb-6">
+              <div className="flex items-start gap-3 mb-4">
+                <MapPin className="w-4 h-4 text-teal-400 shrink-0 mt-0.5" />
+                <div>
+                  <p className="text-slate-300 text-sm leading-relaxed">
+                    Lucky hostel sec number 32<br />
+                    dy Patil College Rd behind Ojhos hospital<br />
+                    bhondwe corner opposite pradeep sweets<br />
+                    Pune, Maharashtra
+                  </p>
+                </div>
+              </div>
             </div>
-            <p className="text-[10px] text-slate-500 mt-4">
-              All properties are certified by local municipal safety bodies.
-            </p>
+
+            {/* Social Media Links */}
+            <div>
+              <h5 className="text-slate-300 font-semibold mb-3 text-xs uppercase tracking-wider">Follow Us</h5>
+              <div className="flex flex-wrap gap-3">
+                <a 
+                  href="https://www.instagram.com/nextgenliving01/" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-800 px-4 py-2 rounded-xl transition-all duration-200 hover:-translate-y-0.5"
+                >
+                  <span className="text-lg">📸</span>
+                  <span className="text-slate-200 font-semibold text-xs">Instagram</span>
+                </a>
+                <a 
+                  href="https://www.youtube.com/@NextgenLivingPune" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-800 px-4 py-2 rounded-xl transition-all duration-200 hover:-translate-y-0.5"
+                >
+                  <span className="text-lg">▶️</span>
+                  <span className="text-slate-200 font-semibold text-xs">YouTube</span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div className="max-w-7xl mx-auto pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
-          <p>© {new Date().getFullYear()} NextGenLiving Hostels Pune. All Rights Reserved.</p>
-          <div className="flex gap-4 items-center">
-            <a href="#" className="hover:underline">Privacy Policy</a>
-            <span>•</span>
-            <a href="#" className="hover:underline">Refund Policy</a>
-            <span>•</span>
-            <a href="#" className="hover:underline">Terms of Staying</a>
+        {/* Bottom Bar */}
+        <div className="max-w-7xl mx-auto pt-8 border-t border-slate-800">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-[11px] md:text-xs">
+            {/* Left: Website Developed By */}
+            <p className="text-slate-400 font-medium">
+              Website Developed By <a href="https://aayushpanchal.in/" target="_blank" rel="noopener noreferrer" className="text-teal-400 hover:text-teal-300 font-semibold underline">Aayush Panchal</a>
+            </p>
+            
+            {/* Middle: Copyright */}
+            <p className="text-slate-500 text-center">
+              © {new Date().getFullYear()} NextGenLiving Hostels Pune. All Rights Reserved.
+            </p>
+            
+            {/* Right: Policies (optional) */}
+            <div className="flex gap-4 items-center text-slate-600">
+              <a href="#" className="hover:text-slate-400 hover:underline">Privacy Policy</a>
+              <span>•</span>
+              <a href="#" className="hover:text-slate-400 hover:underline">Terms</a>
+            </div>
           </div>
-          <p className="text-slate-400">
-            Website Developed By <a href="https://aayushpanchal.in/" target="_blank" rel="noopener noreferrer" className="text-teal-400 hover:text-teal-300 font-semibold underline">Aayush Panchal</a>
-          </p>
         </div>
       </footer>
 
