@@ -1318,12 +1318,7 @@ export default function App() {
                   </p>
                 </div>
 
-                <div className="flex items-center gap-3 pt-4 border-t border-slate-100">
-                  <img 
-                    src={test.avatar} 
-                    alt={test.name} 
-                    className="w-10 h-10 rounded-full object-cover border"
-                  />
+                <div className="pt-4 border-t border-slate-100">
                   <div>
                     <h4 className="font-extrabold text-slate-900 text-sm">{test.name}</h4>
                     <p className="text-xs text-slate-500">{test.role}</p>
