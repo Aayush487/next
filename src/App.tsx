@@ -1620,7 +1620,7 @@ export default function App() {
       </section>
 
       {/* PROFESSIONAL BRANDING FOOTER */}
-      <footer className="bg-slate-950 text-[#E5E4E2] py-16 px-4 border-t border-slate-800 text-xs md:text-sm">
+      <footer className="bg-black text-[#E5E4E2] py-16 px-4 border-t border-slate-800 text-xs md:text-sm">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12 mb-12">
           
           {/* Column 1: About NextGen with Logo */}
