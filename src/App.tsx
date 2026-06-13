@@ -458,11 +458,13 @@ export default function App() {
           {/* Mobile hamburger menu */}
           <button 
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 text-slate-800 hover:text-teal-600 transition focus:outline-none cursor-pointer"
+            className="lg:hidden p-2 text-slate-800 hover:text-teal-600 transition focus:outline-none cursor-pointer flex flex-col gap-1"
           >
             <span className="text-xs font-black block tracking-widest uppercase">
-              {mobileMenuOpen ? "[ CLOSE ]" : "[ MENU ]"}
+              {mobileMenuOpen ? "CLOSE" : "MENU"}
             </span>
+            <span className="w-6 h-0.5 bg-slate-800 hover:bg-teal-600 transition"></span>
+            <span className="w-4 h-0.5 bg-slate-800 hover:bg-teal-600 transition"></span>
           </button>
 
         </div>
