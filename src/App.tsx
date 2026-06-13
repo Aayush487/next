@@ -1405,7 +1405,7 @@ export default function App() {
                   <div>
                     <strong className="block text-slate-900">Pune Headquarters Address</strong>
                     <span className="text-slate-600 text-xs leading-relaxed block mt-1">
-                      Atul Plaza Complex, Opp. Bharati Vidyapeeth University Campus Ground Roads, Katraj, Pune, Maharashtra 411046
+                      Lucky hostel sec number 32 dy Patil College Rd behind Ojhos hospital, bhondwe corner opposite pradeep sweets
                     </span>
                   </div>
                 </div>
@@ -1475,7 +1475,7 @@ export default function App() {
                   
                   <div className="mt-4 flex gap-2">
                     <a 
-                      href="https://maps.google.com/?q=Pune+Katraj+Hostels"
+                      href="https://maps.app.goo.gl/XxUBVNf8ChJGMNBz6"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="bg-teal-600 hover:bg-teal-500 text-white text-[11px] font-bold px-3 py-2 rounded-lg transition"
@@ -1651,9 +1651,9 @@ export default function App() {
           <div>
             <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-3">Pune Landmarks Connected</h4>
             <ul className="text-slate-400 text-xs space-y-2">
-              <li>• Katraj (Near Bharati Vidyapeeth Campus)</li>
-              <li>• Hinjawadi Phase 1 (Near Symbiosis Gate)</li>
-              <li>• Bibwewadi (Near VIIT / VIT College grounds)</li>
+              <li>• Bhondwe Corner (Opposite Pradeep Sweets)</li>
+              <li>• Behind Ojjos Hospital</li>
+              <li>• D.Y. Patil College Road, Sector 32</li>
               <li>• Akurdi (Near D.Y. Patil International University)</li>
             </ul>
           </div>
@@ -1674,13 +1674,16 @@ export default function App() {
 
         <div className="max-w-7xl mx-auto pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
           <p>© {new Date().getFullYear()} NextGenLiving Hostels Pune. All Rights Reserved.</p>
-          <div className="flex gap-4">
+          <div className="flex gap-4 items-center">
             <a href="#" className="hover:underline">Privacy Policy</a>
             <span>•</span>
             <a href="#" className="hover:underline">Refund Policy</a>
             <span>•</span>
             <a href="#" className="hover:underline">Terms of Staying</a>
           </div>
+          <p className="text-slate-400">
+            Website Developed By <a href="https://aayushpanchal.in/" target="_blank" rel="noopener noreferrer" className="text-teal-400 hover:text-teal-300 font-semibold underline">Aayush Panchal</a>
+          </p>
         </div>
       </footer>
 
