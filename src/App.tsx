@@ -253,7 +253,7 @@ export default function App() {
   const testimonials = [
     {
       id: 1,
-      name: "Aditya Jadav",
+      name: "Rohit Jadav",
       role: "Student, Dy Patil Pune",
       text: "The study rooms are exceptionally quiet, and fingerprint entry ensures absolute safety. Daily housekeeping team sweeps the bathroom nicely. Perfect hostel at starting price of 5,000.",
       rating: 5,
