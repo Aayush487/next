@@ -1621,49 +1621,142 @@ export default function App() {
 
       {/* PROFESSIONAL BRANDING FOOTER */}
       <footer className="bg-slate-950 text-[#E5E4E2] py-16 px-4 border-t border-slate-800 text-xs md:text-sm">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mb-12">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12 mb-12">
           
           {/* Column 1: About NextGen with Logo */}
-          <div>
+          <div className="space-y-4">
             <h4 className="font-extrabold text-white text-xl mb-4 flex items-center gap-3">
-              <Compass className="w-7 h-7 text-teal-400 rotate-45" /> NextGen Living
+              <Compass className="w-8 h-8 text-teal-500 rotate-45" /> NextGen Living
             </h4>
-            <p className="text-slate-400 text-sm leading-relaxed mb-6">
+            <p className="text-slate-400 text-sm leading-relaxed">
               Providing premium student PG and corporate boys & girls rooms across multiple landmarks in Pune, Maharashtra with complete safety and comfort.
             </p>
           </div>
 
           {/* Column 2: All PG Names */}
-          <div>
-            <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-5 pb-2 border-b border-slate-800">Our Properties</h4>
-            <ul className="text-slate-300 text-sm space-y-3">
-              <li className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 bg-teal-400 rounded-full"></span>
+          <div className="space-y-4">
+            <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-6 pb-3 border-b border-slate-800">Our Properties</h4>
+            <ul className="text-slate-300 text-sm space-y-4">
+              <li className="flex items-center gap-3">
+                <span className="w-2 h-2 bg-teal-500 rounded-full"></span>
                 Atul Plaza – Lucky Girls Hostel
               </li>
-              <li className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 bg-teal-400 rounded-full"></span>
+              <li className="flex items-center gap-3">
+                <span className="w-2 h-2 bg-teal-500 rounded-full"></span>
                 Pratibha Angan – Lucky Boys Hostel
               </li>
-              <li className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 bg-teal-400 rounded-full"></span>
+              <li className="flex items-center gap-3">
+                <span className="w-2 h-2 bg-teal-500 rounded-full"></span>
                 Yashwant Apartment – Lucky Boys Hostel
               </li>
-              <li className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 bg-teal-400 rounded-full"></span>
+              <li className="flex items-center gap-3">
+                <span className="w-2 h-2 bg-teal-500 rounded-full"></span>
                 Teja Shree Sadan – Lucky Boys Hostel
               </li>
             </ul>
           </div>
 
-          {/* Column 3: Address and Social Media */}
-          <div>
-            <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-5 pb-2 border-b border-slate-800">Get in Touch</h4>
+          {/* Column 3: Quick Links */}
+          <div className="space-y-4">
+            <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-6 pb-3 border-b border-slate-800">Quick Links</h4>
+            <ul className="text-slate-300 text-sm space-y-2">
+              <li>
+                <a href="#home" className="hover:text-teal-500 transition-colors duration-200">Home</a>
+              </li>
+              <li>
+                <a href="#rooms" className="hover:text-teal-500 transition-colors duration-200">Rooms & Amenities</a>
+              </li>
+              <li>
+                <a href="#gallery" className="hover:text-teal-500 transition-colors duration-200">Gallery</a>
+              </li>
+              <li>
+                <a href="#contact" className="hover:text-teal-500 transition-colors duration-200">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 4: Follow Us */}
+          <div className="space-y-4">
+            <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-6 pb-3 border-b border-slate-800">Follow Us</h4>
+            <div className="flex flex-col gap-3">
+              <a 
+                href="https://www.instagram.com/nextgenliving01/" 
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-slate-300 hover:text-teal-500 transition-colors duration-200"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <span className="font-medium text-sm">Instagram</span>
+              </a>
+              <a 
+                href="https://www.facebook.com/" 
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-slate-300 hover:text-teal-500 transition-colors duration-200"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
+                <span className="font-medium text-sm">Facebook</span>
+              </a>
+              <a 
+                href="https://www.youtube.com/@NextgenLivingPune" 
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-slate-300 hover:text-teal-500 transition-colors duration-200"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                </svg>
+                <span className="font-medium text-sm">YouTube</span>
+              </a>
+            </div>
+          </div>
+
+          {/* Column 5: Contact Info */}
+          <div className="space-y-4">
+            <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-6 pb-3 border-b border-slate-800">Contact Info</h4>
+            <div className="space-y-4">
+              <div className="flex items-start gap-4">
+                <Phone className="w-5 h-5 text-teal-500 shrink-0 mt-0.5" />
+                <div>
+                  <p className="text-slate-300 text-sm">
+                    <a href="tel:+918888873572" className="hover:text-teal-500 transition-colors duration-200">+91 88888 73572</a>
+                  </p>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <MessageSquare className="w-5 h-5 text-teal-500 shrink-0 mt-0.5" />
+                <div>
+                  <p className="text-slate-300 text-sm">
+                    <a href="https://wa.me/917666264980" target="_blank" rel="noopener noreferrer" className="hover:text-teal-500 transition-colors duration-200">+91 76662 64980</a>
+                  </p>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <Mail className="w-5 h-5 text-teal-500 shrink-0 mt-0.5" />
+                <div>
+                  <p className="text-slate-300 text-sm">
+                    <a href="mailto:info@nextgenliving.in" className="hover:text-teal-500 transition-colors duration-200">info@nextgenliving.in</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Column 6: Get in Touch */}
+          <div className="space-y-4">
+            <h4 className="font-bold text-white text-xs uppercase tracking-widest mb-6 pb-3 border-b border-slate-800">Get in Touch</h4>
             
             {/* Address */}
-            <div className="mb-6">
-              <div className="flex items-start gap-3 mb-4">
-                <MapPin className="w-4 h-4 text-teal-400 shrink-0 mt-0.5" />
+            <div className="space-y-4">
+              <div className="flex items-start gap-4">
+                <MapPin className="w-5 h-5 text-teal-500 shrink-0 mt-0.5" />
                 <div>
                   <p className="text-slate-300 text-sm leading-relaxed">
                     Lucky hostel sec number 32<br />
@@ -1674,52 +1767,27 @@ export default function App() {
                 </div>
               </div>
             </div>
-
-            {/* Social Media Links */}
-            <div>
-              <h5 className="text-slate-300 font-semibold mb-3 text-xs uppercase tracking-wider">Follow Us</h5>
-              <div className="flex flex-wrap gap-3">
-                <a 
-                  href="https://www.instagram.com/nextgenliving01/" 
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-800 px-4 py-2 rounded-xl transition-all duration-200 hover:-translate-y-0.5"
-                >
-                  <span className="text-lg">📸</span>
-                  <span className="text-slate-200 font-semibold text-xs">Instagram</span>
-                </a>
-                <a 
-                  href="https://www.youtube.com/@NextgenLivingPune" 
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 bg-slate-900 hover:bg-slate-800 border border-slate-800 px-4 py-2 rounded-xl transition-all duration-200 hover:-translate-y-0.5"
-                >
-                  <span className="text-lg">▶️</span>
-                  <span className="text-slate-200 font-semibold text-xs">YouTube</span>
-                </a>
-              </div>
-            </div>
           </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="max-w-7xl mx-auto pt-8 border-t border-slate-800">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-[11px] md:text-xs">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-6 text-[11px] md:text-sm">
             {/* Left: Website Developed By */}
-            <p className="text-slate-400 font-medium">
-              Website Developed By <a href="https://aayushpanchal.in/" target="_blank" rel="noopener noreferrer" className="text-teal-400 hover:text-teal-300 font-semibold underline">Aayush Panchal</a>
+            <p className="text-slate-400 font-semibold text-sm">
+              Website Developed By <a href="https://aayushpanchal.in/" target="_blank" rel="noopener noreferrer" className="text-teal-500 hover:text-teal-400 font-semibold underline transition-colors duration-200">Aayush Panchal</a>
             </p>
             
             {/* Middle: Copyright */}
-            <p className="text-slate-500 text-center">
+            <p className="text-slate-400 text-center font-medium">
               © {new Date().getFullYear()} NextGenLiving Hostels Pune. All Rights Reserved.
             </p>
             
-            {/* Right: Policies (optional) */}
-            <div className="flex gap-4 items-center text-slate-600">
-              <a href="#" className="hover:text-slate-400 hover:underline">Privacy Policy</a>
-              <span>•</span>
-              <a href="#" className="hover:text-slate-400 hover:underline">Terms</a>
+            {/* Right: Policies */}
+            <div className="flex gap-6 items-center text-slate-500">
+              <a href="#" className="hover:text-teal-500 hover:underline transition-colors duration-200 font-medium">Privacy Policy</a>
+              <span className="text-slate-700">•</span>
+              <a href="#" className="hover:text-teal-500 hover:underline transition-colors duration-200 font-medium">Terms of Service</a>
             </div>
           </div>
         </div>
