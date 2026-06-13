@@ -262,7 +262,7 @@ export default function App() {
     {
       id: 2,
       name: "Krish Jain",
-      role: "",
+      role: "Student, Dy Patil Pune",
       text: "My parents were so worried about my safety when I relocated to Pune. Thanks to NextGen Living's biometric locks and warden support, they sleep completely worry-free! Brilliant accommodation.",
       rating: 5,
       avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=120"
