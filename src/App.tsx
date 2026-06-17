@@ -148,7 +148,7 @@ export default function App() {
       ],
       roomType: "2 Sharing Room",
       pricing: "Starting From ₹5,000/Month",
-      address: "Atul Plaza, Near Bharati Vidyapeeth University Campus, Katraj, Pune, Maharashtra 411046",
+      address: "Atul Plaza, Near DY Patil University Campus, Akurdi, Pune, Maharashtra 411035",
       landmark: "Near Dy Patil college Akurdi",
       googleMapLink: "https://maps.app.goo.gl/zxUuRx9BNQKht82a6",
       spotsLeft: 3
