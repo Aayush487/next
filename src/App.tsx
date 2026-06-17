@@ -217,7 +217,7 @@ export default function App() {
       ],
       roomType: "2 Sharing Room",
       pricing: "Starting From ₹5,000/Month",
-      address: "Teja Shree Sadan, Akurdi Chowk, Near D.Y. Patil International University, Pune, Maharashtra 411035",
+      address: "Teja Shree Sadan, Akurdi Chowk, Near Near DY Patil University Campus, Akurdi, Pune, Maharashtra 411035",
       landmark: "near D mart",
       googleMapLink: "https://maps.app.goo.gl/o4ngYVM6MKVQncf86",
       spotsLeft: 6
