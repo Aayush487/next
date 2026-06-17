@@ -171,7 +171,7 @@ export default function App() {
       ],
       roomType: "2 Sharing Room",
       pricing: "Starting From ₹5,000/Month",
-      address: "Pratibha Angan, Near Symbiosis Institute of Technology, Hinjawadi Phase 1, Pune, Maharashtra 411057",
+      address: "Pratibha Angan, Near DY Patil University Campus, Akurdi, Pune, Maharashtra 411035",
       landmark: "D mart Road opp. RP Fitness",
       googleMapLink: "https://maps.app.goo.gl/uxtrsDVaKf2Jz9YWA",
       spotsLeft: 5
