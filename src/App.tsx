@@ -194,7 +194,7 @@ export default function App() {
       ],
       roomType: "2 Sharing Room",
       pricing: "Starting From ₹5,000/Month",
-      address: "Yashwant Apartment, Opp. VIT College Road, Bibwewadi, Pune, Maharashtra 411037",
+      address: "Yashwant Apartment, Near DY Patil University Campus, Akurdi, Pune, Maharashtra 411035",
       landmark: "near global hospital akurdi",
       googleMapLink: "https://maps.app.goo.gl/aWC153YGLRxpMFdSA",
       spotsLeft: 2
