@@ -389,10 +389,9 @@ export default function App() {
     if (selectedObj.id === "pratibha-angan") base = 4800;
     if (selectedObj.id === "teja-shree") base = 4900;
 
-    let foodAddon = calcFoodPackage === "premium" ? 1800 : 900;
     let acAddon = calcAcRoom ? 1500 : 0;
     
-    return (base + foodAddon + acAddon) * calcDuration;
+    return (base + acAddon) * calcDuration;
   };
 
   const filteredHostels = genderFilter === 'all' 
@@ -1183,33 +1182,7 @@ export default function App() {
                   </div>
                 </div>
 
-                <div>
-                  <label className="block text-slate-800 text-xs font-bold mb-2 uppercase tracking-wide">Food Package:</label>
-                  <div className="grid grid-cols-2 gap-2">
-                    <button
-                      onClick={() => setCalcFoodPackage("standard")}
-                      className={`p-3 rounded-xl text-left border transition ${
-                        calcFoodPackage === "standard" 
-                          ? "bg-teal-50 text-teal-800 border-teal-600" 
-                          : "bg-white text-slate-700 border-slate-200"
-                      }`}
-                    >
-                      <strong className="block text-xs">Standard Dining</strong>
-                      <span className="text-[10px] text-slate-500">Breakfast + Mo-Fr Dinners</span>
-                    </button>
-                    <button
-                      onClick={() => setCalcFoodPackage("premium")}
-                      className={`p-3 rounded-xl text-left border transition ${
-                        calcFoodPackage === "premium" 
-                          ? "bg-teal-50 text-teal-800 border-teal-600" 
-                          : "bg-white text-slate-700 border-slate-200"
-                      }`}
-                    >
-                      <strong className="block text-xs">Premium Dining</strong>
-                      <span className="text-[10px] text-slate-500">3 Daily Meals + Sunday Special</span>
-                    </button>
-                  </div>
-                </div>
+
 
                 <div className="flex items-center gap-3 bg-white p-3.5 rounded-xl border border-slate-200">
                   <input 
