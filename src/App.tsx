@@ -938,11 +938,7 @@ export default function App() {
                     </span>
                   </div>
 
-                  <div className="absolute bottom-4 left-4 right-4 text-white flex justify-between items-end">
-                    <div>
-                      <span className="block text-[10px] uppercase font-bold tracking-widest text-slate-300">Monthly Plan Starting</span>
-                      <p className="text-xl sm:text-2xl font-black text-white">{hostel.pricing}</p>
-                    </div>
+                  <div className="absolute bottom-4 right-4 text-white">
                     {hostel.spotsLeft <= 3 ? (
                       <span className="bg-rose-600 text-white px-3 py-1 rounded-lg text-[10px] font-bold animate-pulse">
                         Only {hostel.spotsLeft} beds left!
